@@ -1,5 +1,6 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 // index.d.ts
-declare module "*.gql" {
+declare module '*.gql' {
     const content: any;
     export default content;
 }

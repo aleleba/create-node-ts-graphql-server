@@ -12,7 +12,7 @@ server.use(
 	createHandler({
 		schema,
 		context(req) {
-			const res = req.context.res
+			const res = req.context.res;
 			return {req, res};
 		},
 	})
@@ -22,7 +22,7 @@ server.use(
 if (require.main === module) {
 	const app = express();
 	app.listen((process.env.PORT || 4000), () => {
-		console.log(`Iniciando Express en el puerto 4000`); /*${app.get('port')}*/
+		console.log('Iniciando Express en el puerto 4000'); /*${app.get('port')}*/
 	});
 }
 

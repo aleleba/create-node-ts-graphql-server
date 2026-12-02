@@ -4,9 +4,9 @@ This project aims to have a starter kit for creating a new Node with typescript,
 
 Tech(Library or Framework) | Version |
 --- | --- |
-Jest (Testing) | 30.4.2
+Jest (Testing) | 30.5.2
 Typescript | 6.0.3
-GraphQL | 16.14.1
+GraphQL | 16.15.0
 Type GraphQL | 2.0.0-rc.3
 
 ## Setup

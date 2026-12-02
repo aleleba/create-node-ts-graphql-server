@@ -1,18 +1,18 @@
-'use strict'
+'use strict';
 
-import { buildSchemaSync } from "type-graphql"
+import { buildSchemaSync } from 'type-graphql';
 import {
-    TestResolverQuery,
-    TestResolverMutation
-} from "@GraphQL/resolvers";
+	TestResolverQuery,
+	TestResolverMutation
+} from '@GraphQL/resolvers';
 
-export * from './test.schema'
+export * from './test.schema';
 
 const schema = buildSchemaSync({
-        resolvers: [
-            TestResolverQuery,
-            TestResolverMutation,
-        ],
-        emitSchemaFile: true,
-    })
-export default schema
+	resolvers: [
+		TestResolverQuery,
+		TestResolverMutation,
+	],
+	emitSchemaFile: true,
+});
+export default schema;
